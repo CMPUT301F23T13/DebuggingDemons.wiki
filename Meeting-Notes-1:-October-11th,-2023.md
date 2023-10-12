@@ -10,12 +10,12 @@
 
 - CRC Cards
 
-  Eli and Iris --> working on the CRC cards
-
-## Storyboard Pages Needed
+  Eli, Iris and Zahra --> working on the CRC cards
 
 
 
 
 
-## CRC Cards Needed
+
+
+
