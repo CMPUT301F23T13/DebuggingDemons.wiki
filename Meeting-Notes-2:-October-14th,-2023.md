@@ -40,16 +40,16 @@
 # Camera
   Contains a take image button. Allows for the selecting of scanning barcode and serial number
 
-Swastik -> Start working on list screen layout (filter, sort, delete, add, total)
-Peter ->
-JunCheng -> Has figma draft document. Working on filter sidebar and camera icon + screen
+ - Swastik -> Start working on list screen layout (filter, sort, delete, add, total)
+ - Peter ->
+ - JunCheng -> Has figma draft document. Working on filter sidebar and camera icon + screen
 
 
 ## CRC Cards
   Added to the CRC cards discussion page.
   
-  Iris -> Item and Profile
-  Eli -> Tag and ItemList
-  Zahra -> Photograph
+  - Iris -> Item and Profile
+  - Eli -> Tag and ItemList
+  - Zahra -> Photograph
 
   Group -> Scanning (Talk to TA about specific questions regarding functionality)
