@@ -48,8 +48,8 @@
 ## CRC Cards
   Added to the CRC cards discussion page.
   
-  - Iris -> Item and Profile
-  - Eli -> Tag and ItemList
-  - Zahra -> Photograph
+  - Iris -> Item and Profile CRC Cards (Finish Timeline: Before Tuesday)
+  - Eli -> Tag and ItemList CRC Cards (Finish Timeline: Before Tuesday)
+  - Zahra -> Photograph CRC Cards (Should be done by Monday; Wednesday at the latest)
 
   Group -> Scanning (Talk to TA about specific questions regarding functionality)
