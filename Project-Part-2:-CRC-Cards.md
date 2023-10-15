@@ -1,55 +1,55 @@
 # Item
 
-## ItemActivity
+### ItemActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ItemAddActivity
+### ItemAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ItemEditActivity
+### ItemEditActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ItemStorageActivity
+### ItemStorageActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ItemChangeController
+### ItemChangeController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ItemDB
+### ItemDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ItemDBConnector
+### ItemDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ItemProperties
+### ItemProperties
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
@@ -58,35 +58,35 @@
 
 # ItemList
 
-## ListActivity
+### ListActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ListDB
+### ListDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ListProperties
+### ListProperties
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ListSortActivity
+### ListSortActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ListFilterActivity
+### ListFilterActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
@@ -95,42 +95,42 @@
 
 # Tag
 
-## TagActivity
+### TagActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## TagAddActivity
+### TagAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## TagDB
+### TagDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## TagController
+### TagController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## TagConnector
+### TagConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## Tag
+### Tag
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
@@ -139,28 +139,28 @@
 
 # Photograph
 
-## PhotographActivity
+### PhotographActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## PhotographAddActivity
+### PhotographAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## PhotographDB
+### PhotographDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## PhotographDBConnector
+### PhotographDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
@@ -169,7 +169,7 @@
 
 # Scanning
 
-## ScanningActivity
+### ScanningActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
@@ -178,21 +178,21 @@
 
 # Profile
 
-## ProfileActivity
+### ProfileActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ProfileDB
+### ProfileDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-## ProfileDBConnector
+### ProfileDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
