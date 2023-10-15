@@ -49,7 +49,7 @@
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-### ItemProperties
+### Item
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
@@ -61,9 +61,11 @@
 ### ListActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display the list of Items  | ?  |
-| ?  | ?  |
-| ?  | ?  |
+| Display the list of Items  | ListDB  |
+| Allow the user to go to the ItemAddActivity  | ItemAddActivity  |
+| Allow the user to go to the ItemEditActivity | ItemEditActivity  |
+| Take input from the user that indicates deleting an Item  | ListDB  |
+| Allow the user to go to the ListFilterActivity  | ListFilterActivity  |
 
 ### ListDB
 | Responsibilities | Collaborators |
@@ -80,17 +82,17 @@
 ### ListProperties
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display the total estimated value of all the Items  | ?  |
+| Display the total estimated value of all the Items  | Item  |
 
-### ListSortActivity
+### ListSort
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Receive user input for sorting Items by a specific field  | ListActivity  |
+| Take input from the user that indicates sorting the list of Items by a given field  | Item  |
 
 ### ListFilterActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Receive user input for filtering Items  | ListActivity  |
+| Receive user input for filtering Items  | Item  |
 
 # Tag
 
@@ -98,12 +100,10 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | ?  | ?  |
-| ?  | ?  |
 
 ### TagAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| ?  | ?  |
 | ?  | ?  |
 
 ### TagDB
