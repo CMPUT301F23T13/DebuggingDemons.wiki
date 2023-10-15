@@ -1,3 +1,11 @@
+## Present Members
+  - JunCheng
+  - Iris
+  - Peter
+  - Eli
+  - Swastik
+  - Zahra
+
 # Project Part 2 Task Allocation
 
 - Product Backlog
