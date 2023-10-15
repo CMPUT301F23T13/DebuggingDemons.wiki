@@ -99,12 +99,13 @@
 ### TagActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| ?  | ?  |
+| Display the list of Tags  | TagDB  |
+| Allow the user to go to the TagAddActivity  | ItemAddActivity  |
 
 ### TagAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| ?  | ?  |
+| Take input from the user that indicates adding a new Tag  | TagDB  |
 
 ### TagDB
 | Responsibilities | Collaborators |
@@ -116,12 +117,6 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Connect to the Firebase Firestore database  | TagDB  |
-
-### TagController
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| ?  | ?  |
-| ?  | ?  |
 
 ### Tag
 | Responsibilities | Collaborators |
