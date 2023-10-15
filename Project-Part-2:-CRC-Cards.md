@@ -61,11 +61,18 @@
 ### ListActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| Display the list of Items  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 ### ListDB
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+### ListDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
@@ -116,14 +123,12 @@
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-### TagController
+### TagDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Connect to the Firebase Firestore database  | TagDB  |
 
-### TagConnector
+### TagController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
@@ -133,9 +138,7 @@
 ### Tag
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Keep the name of the Tag  |   |
 
 # Photograph
 
