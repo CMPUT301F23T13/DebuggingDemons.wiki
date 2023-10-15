@@ -61,9 +61,9 @@
 ### ListActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display the list of Items  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Display the list of Items  | ?  |
+| ?  | ?  |
+| ?  | ?  |
 
 ### ListDB
 | Responsibilities | Collaborators |
@@ -80,12 +80,12 @@
 ### ListProperties
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display the total estimated value of all the Items  | Content Cell  |
+| Display the total estimated value of all the Items  | ?  |
 
 ### ListSortActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Receive user input for sorting Items  | ListActivity  |
+| Receive user input for sorting Items by a specific field  | ListActivity  |
 
 ### ListFilterActivity
 | Responsibilities | Collaborators |
@@ -97,16 +97,14 @@
 ### TagActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| ?  | ?  |
+| ?  | ?  |
 
 ### TagAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| ?  | ?  |
+| ?  | ?  |
 
 ### TagDB
 | Responsibilities | Collaborators |
@@ -122,9 +120,8 @@
 ### TagController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| ?  | ?  |
+| ?  | ?  |
 
 ### Tag
 | Responsibilities | Collaborators |
