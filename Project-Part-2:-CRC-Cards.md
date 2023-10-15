@@ -68,37 +68,29 @@
 ### ListDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Add an Item to the Firebase Firestore database  | ListDBConnector  |
+| Edit/Delete an Item in the Firebase Firestore database  | ListDBConnector  |
+| Get Item data from the Firebase Firestore database  | ListDBConnector  |
 
 ### ListDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Connect to the Firebase Firestore database  | ListDB  |
 
 ### ListProperties
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Display the total estimated value of all the Items  | Content Cell  |
 
 ### ListSortActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Receive user input for sorting Items  | ListActivity  |
 
 ### ListFilterActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Receive user input for filtering Items  | ListActivity  |
 
 # Tag
 
@@ -119,9 +111,8 @@
 ### TagDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Add a Tag to the Firebase Firestore database  | TagDBConnector  |
+| Get Tag data from the Firebase Firestore database  | TagDBConnector  |
 
 ### TagDBConnector
 | Responsibilities | Collaborators |
