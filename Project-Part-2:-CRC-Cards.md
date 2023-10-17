@@ -136,9 +136,9 @@
 ### PhotographActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display camera screen ( Connects to Phone Camera or in-app camera )| |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Display camera screen (either connects to phone camera app or shows in-app camera )| |
+| Contains button to take a picture |  |
+| Also has button to save image | PhotographAddActivity |
 
 ### PhotographAddActivity
 | Responsibilities | Collaborators |
