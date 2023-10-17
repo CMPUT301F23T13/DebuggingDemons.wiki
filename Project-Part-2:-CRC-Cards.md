@@ -17,10 +17,10 @@
 ### ItemEditActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Displays values stored in Items taken from ItemList (by using ItemStorageController)  | ItemStorageController  |
-| Allowing editing the values displayed  | Item  |
-| Validate any changes made to the item information  |   |
-| Update new information if successfully changed and send the information to ItemStorageController |  |
+| Display information stored in Items taken from ItemStorageActivity (by using ItemStorageController)  | ItemStorageController  |
+| Allow editing the information displayed | Item |
+| Validate any changes made to the item's information |   |
+| Update new information if successfully changed and send the information to ItemStorageController | ItemStorageController |
 
 ### ItemStorageActivity
 | Responsibilities | Collaborators |
