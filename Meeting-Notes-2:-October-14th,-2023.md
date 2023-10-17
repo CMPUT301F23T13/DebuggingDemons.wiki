@@ -30,24 +30,26 @@
 - Have photographs menu inside items
 
 
-# Add Screen
+### Add Screen
  Goes to new page with name, date, serial number, description, make, model, comment.
 
-# Sort screen
+### Sort screen
  Have a drop-down list with the different fields that you can sort by and with up and down arrows next to it. One click (up arrow) = ascending; two clicks (down arrow)
 
-# Tags screen
+### Tags screen
   Multiple already defined tags, add new tags button, back button.
 
-# Camera
+### Camera
   Contains a take image button. Allows for the selecting of scanning barcode and serial number
 
+## Next Steps
+
+### Storyboard
  - Swastik -> Start working on list screen layout (filter, sort, delete, add, total)
- - Peter ->
- - JunCheng -> Has figma draft document. Working on filter sidebar and camera icon + screen
+ - Peter -> Working on layout of main 'list of items' page
+ - JunCheng -> Has figma draft document. Working on 'tags' page which allows for the creation of new tags and selecting of tags to apply to item(s)
 
-
-## CRC Cards
+### CRC Cards
   Added to the CRC cards discussion page.
   
   - Iris -> Item and Profile CRC Cards (Finish Timeline: Before Tuesday)
