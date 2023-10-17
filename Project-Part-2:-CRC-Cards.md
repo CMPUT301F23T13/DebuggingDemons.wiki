@@ -26,20 +26,19 @@
 ### ItemStorageActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
+| Display each item’s date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, comment, photos and tags  | ItemStorageController  |
+
+
+
+### ItemStorageController
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
 | Store all items’ information contained in ItemDB  | ItemDB  |
 | Get all item’s information in ItemStorageActivity  | ItemStorageActivity  |
 | Tell ItemDB to remove an item’s information  | ItemDB  |
 | Tell ItemDB to update an item’s information | ItemDB |
 | Tell ItemDB to delete an item | ItemDB |
 | Tell Item class to update an item’s information |  |
-
-
-### ItemStorageController
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 ### ItemDB
 | Responsibilities | Collaborators |
