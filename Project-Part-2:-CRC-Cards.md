@@ -26,9 +26,7 @@
 ### ItemStorageActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display each item’s date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, comment, photos and tags  | ItemStorageController  |
-
-
+| Store each item’s date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, comment, photos and tags | ItemStorageController  |
 
 ### ItemStorageController
 | Responsibilities | Collaborators |
