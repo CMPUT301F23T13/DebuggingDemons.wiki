@@ -136,28 +136,28 @@
 ### PhotographActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display all photographs associated with an item | PhotographDB, ItemDB  |
+| Display camera screen ( Connects to Phone Camera or in-app camera )| |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 ### PhotographAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Adding of a photograph to an item | ItemDB |
+| Adding of a photograph | PhotographDB |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 ### PhotographDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Stores photographs under an item  | Content Cell  |
+| Stores photographs under an item  | ItemDB |
 | Deals with adding/deleting photos | PhotographAddActivity  |
 | Content Cell  | Content Cell  |
 
 ### PhotographDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Connects to the Firebase Firestore database for photographs | PhotographDB  |
+| Connects to the corresponding Firebase Firestore database | PhotographDB  |
 
 
 # Scanning
