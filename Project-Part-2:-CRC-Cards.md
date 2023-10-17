@@ -39,9 +39,10 @@
 ### ItemDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Create a new item with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment  | ItemDBConnector  |
+| Read the information of an item stored in Firebase Firestore database  | ItemDBConnector  |
+| Update the information of an item stored in Firebase Firestore database  | ItemDBConnector  |
+| Delete an item stored in Firebase Firestore database | ItemDBConnector  |
 
 ### ItemDBConnector
 | Responsibilities | Collaborators |
@@ -60,9 +61,6 @@
 | Keeps a serial number of the item (if applicable) |   |
 | Keeps an estimated value of the item |   |
 | Keeps a comment of the item |   |
-
-
-
 
 # ItemList
 
