@@ -10,9 +10,9 @@
 ### ItemAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Allow create a new Item with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, comment, photos, and tags |   |
+| Validate the information provided of the item |   |
+| If validate successfully, sent the new item information to the ItemStorageController  | ItemStorageController |
 
 ### ItemEditActivity
 | Responsibilities | Collaborators |
@@ -43,8 +43,8 @@
 ### ItemDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Create a new item with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment  | ItemDBConnector  |
-| Read the information of an item stored in Firebase Firestore database  | ItemDBConnector  |
+| Create a new item with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, comment, photos, and tags | ItemDBConnector  |
+| Read the information of an item stored in Firebase Firestore database | ItemDBConnector  |
 | Update the information of an item stored in Firebase Firestore database  | ItemDBConnector  |
 | Delete an item stored in Firebase Firestore database | ItemDBConnector  |
 
@@ -57,14 +57,15 @@
 ### Item
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Keeps a date of purchase or acquisition of the item  |   |
-| Keeps a brief description of the item  |   |
-| Keeps a make of the item  |   |
+| Keeps a date of purchase or acquisition of the item |   |
+| Keeps a brief description of the item |   |
+| Keeps a make of the item |   |
 | Keeps a model of the item |   |
 | Keeps a serial number of the item (if applicable) |   |
 | Keeps an estimated value of the item |   |
 | Keeps a comment of the item |   |
-
+| Keeps one or more photos of the item |   | 
+| Keeps one or more tags of the item |   |
 # ItemList
 
 ### ListActivity
