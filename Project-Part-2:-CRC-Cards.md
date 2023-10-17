@@ -52,9 +52,16 @@
 ### Item
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Keeps a date of purchase or acquisition of the item  |   |
+| Keeps a brief description of the item  |   |
+| Keeps a make of the item  |   |
+| Keeps a model of the item |   |
+| Keeps a serial number of the item (if applicable) |   |
+| Keeps an estimated value of the item |   |
+| Keeps a comment of the item |   |
+
+
+
 
 # ItemList
 
