@@ -17,9 +17,10 @@
 ### ItemEditActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Displays values stored in Items taken from ItemList (by using ItemStorageController)  | ItemStorageController  |
+| Allowing editing the values displayed  | Item  |
+| Validate any changes made to the item information  | Content Cell  |
+| Update new information if successfully changed and send the information to ItemStorageController |  |
 
 ### ItemStorageActivity
 | Responsibilities | Collaborators |
