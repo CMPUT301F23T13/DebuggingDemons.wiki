@@ -6,7 +6,9 @@
 - JunCheng
 - Zahra
 
-## Screen Layout Ideas
+
+## Discussed Points
+### Screen Layout Ideas
 - Start at login list
 - Next screen is the list of items
 - Access profile
