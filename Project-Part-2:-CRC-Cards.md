@@ -25,9 +25,13 @@
 ### ItemStorageActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Store all items’ information contained in ItemDB  | ItemDB  |
+| Get all item’s information in ItemStorageActivity  | ItemStorageActivity  |
+| Tell ItemDB to remove an item’s information  | ItemDB  |
+| Tell ItemDB to update an item’s information | ItemDB |
+| Tell ItemDB to delete an item | ItemDB |
+| Tell Item class to update an item’s information |  |
+
 
 ### ItemStorageController
 | Responsibilities | Collaborators |
