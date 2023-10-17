@@ -19,7 +19,7 @@
 | ------------- | ------------- |
 | Displays values stored in Items taken from ItemList (by using ItemStorageController)  | ItemStorageController  |
 | Allowing editing the values displayed  | Item  |
-| Validate any changes made to the item information  | Content Cell  |
+| Validate any changes made to the item information  |   |
 | Update new information if successfully changed and send the information to ItemStorageController |  |
 
 ### ItemStorageActivity
@@ -29,7 +29,7 @@
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-### ItemChangeController
+### ItemStorageController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
