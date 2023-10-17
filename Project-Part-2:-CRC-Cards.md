@@ -3,9 +3,10 @@
 ### ItemActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Display the information of all items | ItemStorageController |
+| Display a button that allows the user to create an item | ItemAddActivity |
+| Display a button that allows the user to edit the information of an item | ItemEditActivity |
+| Display a button that allows the user to delete an item |   |
 
 ### ItemAddActivity
 | Responsibilities | Collaborators |
