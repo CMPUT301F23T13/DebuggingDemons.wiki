@@ -175,20 +175,18 @@
 ### ProfileActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Allow the user to create a unique username  |   |
+| Validate the information provided for username  |   |
+| If validate successfully, sent the username information to ProfileDB  | ProfileDB  |
+| Match all the information of user’s items created before | ProfileDB  |
 
 ### ProfileDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Allow the user to create a unique username in the Firebase Firestore database  | ProfileDBConnector  |
+| Read items belong to the user in the Firebase Firestore database |   |
 
 ### ProfileDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Connect to the Firebase Firestore database | ProfileDB |
