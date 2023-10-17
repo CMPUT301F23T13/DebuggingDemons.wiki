@@ -47,9 +47,8 @@
 ### ItemDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Connect to the Firebase Firestore database  | ItemDB  |
+
 
 ### Item
 | Responsibilities | Collaborators |
