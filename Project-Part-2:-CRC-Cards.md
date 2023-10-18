@@ -131,28 +131,40 @@
 | ------------- | ------------- |
 | Keep the name of the Tag  |   |
 
+# Camera
+
+### CameraActivity
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Display camera screen (shows in-app camera )| |
+| Contains button to take a picture |  |
+| Button to retake image |  |
+| Button to save image | PhotographAddActivity |
+| Button to scan image for serial number/barcode| [ScanningActivity] |
+
+[] = Placeholder collaborator; may change
+
 # Photograph
 
 ### PhotographActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display camera screen (shows in-app camera )| |
-| Contains button to take a picture |  |
-| Button to save image | PhotographAddActivity |
+| Displays list of images belonging to an item | ItemDB, PhotographDB |
+| Contains button to add image | PhotographAddActivity |
+| Button to delete image | PhotographDB |
 
 ### PhotographAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Adding of a photograph | PhotographDB |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Adding of a photograph that is saved by user | PhotographDB |
 
 ### PhotographDB
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Stores photographs under an item  | ItemDB |
-| Deals with adding/deleting photos | PhotographAddActivity  |
-| Content Cell  | Content Cell  |
+| Deals with adding/deleting photos from database | PhotographAddActivity  |
+| Gets photograph information from database | PhotographDBConnector |
+
 
 ### PhotographDBConnector
 | Responsibilities | Collaborators |
