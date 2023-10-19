@@ -167,6 +167,14 @@
 | Deals with adding/deleting photos from database | PhotographAddActivity  |
 | Gets photograph information from database | PhotographDBConnector |
 
+### PhotographStorageController
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Deals with storing of Photographs in database  | PhotographDB |
+| Deals with deleting photos  | PhotographActivity  |
+| Gets photograph information from database | PhotographDBConnector |
+
+
 ### PhotographDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
