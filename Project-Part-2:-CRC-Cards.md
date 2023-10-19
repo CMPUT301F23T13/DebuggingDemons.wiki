@@ -74,6 +74,7 @@
 | Allow the user to go to the ItemEditActivity | ItemEditActivity  |
 | Take input from the user that indicates deleting an Item  | ListDB  |
 | Allow the user to go to the ListFilterActivity  | ListFilterActivity  |
+| Allow the user to select one or multiple Items then go to the TagActivity  | TagActivity  |
 
 ### ListDB
 | Responsibilities | Collaborators |
@@ -108,6 +109,7 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Display the list of Tags  | TagDB  |
+| Allow the user to select one or multiple Tags to assign to one or multiple Items  | ListActivity  |
 | Allow the user to go to the TagAddActivity  | ItemAddActivity  |
 
 ### TagAddActivity
@@ -165,21 +167,18 @@
 | Deals with adding/deleting photos from database | PhotographAddActivity  |
 | Gets photograph information from database | PhotographDBConnector |
 
-
 ### PhotographDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Connects to the corresponding Firebase Firestore database | PhotographDB  |
-
 
 # Scanning
 
 ### ScanningActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Identify serial number from an image  | PhotographDB  |
+| Identify product barcode from an image and retrieve associated product information  | PhotographDB  |
 
 # Profile
 
