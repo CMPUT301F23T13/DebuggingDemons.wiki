@@ -151,9 +151,10 @@
 ### PhotographActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Displays list of images belonging to an item | ItemDB, PhotographDB |
-| Contains button to add image | PhotographAddActivity |
-| Button to delete image | PhotographDB |
+| Displays list of images belonging to an item | ItemStorageActivity, PhotographDB |
+| Display button to delete image(s) | PhotographStorageController  |
+|  | PhotographStorageController |
+
 
 ### PhotographAddActivity
 | Responsibilities | Collaborators |
@@ -170,15 +171,23 @@
 ### PhotographStorageController
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Deals with storing of Photographs in database  | PhotographDB |
-| Deals with deleting photos  | PhotographActivity  |
+| Deals with storing of photographs in database  | PhotographDB |
 | Gets photograph information from database | PhotographDBConnector |
-
+| Tell PhotographDB to delete photograph | PhotographActivity  |
+| Tell PhotographDB to add photograph | PhotographDB |
+| Tell item that a photo has been added | ItemStorageController |
+| Tell item that a photo has been deleted | ItemStorageController
 
 ### PhotographDBConnector
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Connects to the corresponding Firebase Firestore database | PhotographDB  |
+| Connects to the Firebase Firestore database | PhotographDB  |
+
+### Photograph
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Keeps an image |   |
+
 
 # Scanning
 
