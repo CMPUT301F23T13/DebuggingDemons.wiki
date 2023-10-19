@@ -179,6 +179,7 @@
 | ------------- | ------------- |
 | Identify serial number from an image  | PhotographDB  |
 | Identify product barcode from an image and retrieve associated product information  | PhotographDB  |
+| Assign data from scanned serial number or product barcode to an Item  | ItemDB  |
 
 # Profile
 
