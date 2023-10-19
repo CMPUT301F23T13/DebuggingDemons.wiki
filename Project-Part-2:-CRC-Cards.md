@@ -186,7 +186,7 @@
 ### Photograph
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Keeps an image |   |
+| Keeps image name |   |
 
 
 # Scanning
