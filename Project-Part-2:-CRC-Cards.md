@@ -63,7 +63,7 @@
 | Keeps an estimated value of the item |   |
 | Keeps a comment of the item |   |
 | Keeps one or more photos of the item | PhotographStorageController  | 
-| Keeps one or more tags of the item |   |
+| Keeps one or more tags of the item | TagStorageController  |
 # ItemList
 
 ### ListActivity
@@ -116,6 +116,13 @@
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
 | Take input from the user that indicates adding a new Tag  | TagDB  |
+
+### TagStorageController
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Get all tags the user added  | TagDB  |
+| Tell TagDB to add one or more tags | TagDB  |
+| Tell TagDB to delete one or more tags | TagDB |
 
 ### TagDB
 | Responsibilities | Collaborators |
