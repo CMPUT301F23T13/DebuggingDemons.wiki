@@ -108,14 +108,14 @@
 ### TagActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Display the list of Tags  | TagDB  |
+| Display the list of Tags  | TagStorageController  |
 | Allow the user to select one or multiple Tags to assign to one or multiple Items  | ListActivity  |
 | Allow the user to go to the TagAddActivity  | ItemAddActivity  |
 
 ### TagAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Take input from the user that indicates adding a new Tag  | TagDB  |
+| Take input from the user that indicates adding a new Tag  | TagStorageController  |
 
 ### TagStorageController
 | Responsibilities | Collaborators |
