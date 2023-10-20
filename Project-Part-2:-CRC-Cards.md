@@ -160,13 +160,12 @@
 | ------------- | ------------- |
 | Displays list of images belonging to an item | ItemStorageActivity, PhotographDB |
 | Display button to delete image(s) | PhotographStorageController  |
-|  | PhotographStorageController |
 
 
 ### PhotographAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Adding of a photograph that is saved by user | PhotographDB |
+| Adding of a photograph that is saved by user | Photograph, PhotographStorageController |
 
 ### PhotographDB
 | Responsibilities | Collaborators |
@@ -193,6 +192,7 @@
 ### Photograph
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
+| Stores saved image  | |
 | Keeps image name |   |
 
 
