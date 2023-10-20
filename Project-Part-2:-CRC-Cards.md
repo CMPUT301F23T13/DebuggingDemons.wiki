@@ -62,7 +62,7 @@
 | Keeps a serial number of the item (if applicable) |   |
 | Keeps an estimated value of the item |   |
 | Keeps a comment of the item |   |
-| Keeps one or more photos of the item |   | 
+| Keeps one or more photos of the item | PhotographStorageController  | 
 | Keeps one or more tags of the item |   |
 # ItemList
 
