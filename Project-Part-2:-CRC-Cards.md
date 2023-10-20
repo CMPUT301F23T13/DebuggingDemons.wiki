@@ -11,7 +11,7 @@
 ### ItemAddActivity
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Allow create a new Item with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, comment, photos, and tags |   |
+| Allow creating a new Item with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, comment, photos, and tags |   |
 | Validate the information provided of the item |   |
 | If validate successfully, sent the new item information to the ItemStorageController  | ItemStorageController |
 
