@@ -7,7 +7,7 @@
 * Zahra
 
 ## Discussed Points
-* Peter has completed most of US 01.01.01. Finishing US 01.01.01 and working on US 01.02.01. Created item constructor getters and setters. Needs to add the list of items view and the add button for creating new items. Should finish US 01.01.01 before Wednesday.
+* Peter: Completed most of US 01.01.01. Finishing US 01.01.01 and working on US 01.02.01. Created item constructor getters and setters. Needs to add the list of items view and the add button for creating new items. Should finish US 01.01.01 before Wednesday.
 
 * Eli: Planning on starting with the creation of a tag menu for US 03.02.01 as well as the applying of tags to items for US 03.03.01.
 
