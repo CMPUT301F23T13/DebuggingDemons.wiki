@@ -7,7 +7,7 @@
 * Zahra
 
 # Discussed Points
-* TA informed us of missing mock-ups from project part 2. Theses needed to be added to the Github.
+* TA informed us of missing mock-ups from project part 2. These needed to be added to the Github.
 
 * Peter finished US 01.01.01. Needs to work on US 01.02.01, testing, and UML diagram(s) for his tasks.
 
