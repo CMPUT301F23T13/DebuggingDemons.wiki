@@ -5,6 +5,7 @@
 * JunCheng
 * Peter
 * Zahra
+* Swastik
 
 # Discussed Points
 * TA informed us of missing mock-ups from project part 2. These needed to be added to the Github.
