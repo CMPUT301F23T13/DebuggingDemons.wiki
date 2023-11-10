@@ -14,7 +14,7 @@
 
 # Meeting Notes (From today and message correspondence)
 * Peter changed the AddInventoryFragment from a Dialog to a Fragment so images could be added to the item. Fixed issues with adding items to the database. Created item view details menu. Completed assigned user stories (needs to place them in the 'Done' section after review)
-* Eli completed user story 03.03.01 and has Tags page for adding tags. Had issues with delayed tag update but was able to fix it. Added equipping tags functionality for items.
+* Eli completed user story 03.03.01 and has Tags page for adding tags. Had issues with delayed tag update but was able to fix it. Added equipping tags functionality for items. Change of plans, completed user story 03.01.01 instead of user story 03.02.01.
 * JunCheng completed tests for the 'Login page' UI. Finished delete functionality for items on list page.
 * Iris had some issues with the edit of items. Was able to get the edit page to update the database but is trying to get the view details menu that Peter created to update properly.
 * Swastik has completed user stories. Has to write test cases and add comments. 
